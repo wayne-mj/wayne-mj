@@ -1,16 +1,20 @@
-## Hi there 👋
+# Welcome to my GitHub Portfolio
 
-<!--
-**wayne-mj/wayne-mj** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### About
 
-Here are some ideas to get you started:
+Hi there👋, I am Wayne.  I am a programmer across multiple disciplines.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I started programming on the Tandy Color Computer 3 before moving on to IBM PCs and RS/6000 connected terminals at TAFE.
+
+I am always learning, and this is one of my strengths 
+- BASIC, 6809 assembler and machine language,
+- C, 
+- Module-2 (specifically Garden Point's Modula-2), 
+- Fortran and COBOL which I have always had an interest in, 
+- Visual Basic, C#, .Net Framework/Core, 
+- and now web based languages like Blazor, NodeJS (React and NextJS) and TypeScript.
+
+### Projects
+
+I have worked on web projects in the past for different industries, developed applications and utilities for specific project requirements, but I have mostly focused on personal projects that support my needs and requirements or that of colleagues and family members.
+
