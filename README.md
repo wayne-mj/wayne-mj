@@ -9,7 +9,7 @@ I started programming on the Tandy Color Computer 3 before moving on to IBM PCs 
 I am always learning, and this is one of my strengths 
 - BASIC, 6809 assembler and machine language,
 - C, 
-- Module-2 (specifically Garden Point's Modula-2), 
+- Modula-2 (specifically Garden Point's Modula-2), 
 - Fortran and COBOL which I have always had an interest in, 
 - Visual Basic, C#, .Net Framework/Core, 
 - and now web based languages like Blazor, NodeJS (React and NextJS) and TypeScript.
